@@ -1,0 +1,49 @@
+# Reference and downloaded scraper files
+Lina Haddad — Digital Product Builder_files/
+*_files/
+
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+[Dd]esktop.ini
+
+# IDE & Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment & Credentials
+.env
+.env.*
+!.env.example
+
+# Node.js & Dependencies
+node_modules/
+
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+env/
+venv/
+ENV/
+
+# Build & Temporary Files
+tmp/
+temp/
+output/
+artifacts/
+.cache/
+
+# Local Logs & Backup Files
+*.log
+*.bak
+*.tmp
+*.orig
