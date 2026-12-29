@@ -1,60 +1,33 @@
-# Mostafa Eltaweel — Elite Portfolio v2
+# Mostafa Eltaweel — AI Engineering Portfolio
 
-A high-performance, conversion-oriented personal portfolio representing **Mostafa Eltaweel** — **Data Analyst | Business Intelligence & Applied AI**.
+[![Deploy to GitHub Pages](https://github.com/mostafaeltaweel/mostafa-eltaweel-portfolio/actions/workflows/pages.yml/badge.svg)](https://github.com/mostafaeltaweel/mostafa-eltaweel-portfolio/actions/workflows/pages.yml)
+[![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-10b981?style=flat-square&logo=googlechrome&logoColor=white)](https://mostafaeltaweel.github.io/mostafa-eltaweel-portfolio/)
 
-Built with a focus on critical thinking, enterprise analytics, rapid AI prototyping, and outcome-driven problem solving.
+**AI Engineering | Agentic AI & LLMs | Python Automation | RAG**
 
----
+Data-driven, zero-dependency portfolio featuring a **Two-Tier Project Architecture**, an embedded grounded **Ask Mostafa AI** assistant, unified studio-grade showcase visuals, and strict automated verification.
 
-## 🌟 Key Features
+> Engineering rules & cross-platform sync contract live in [`AGENTS.md`](AGENTS.md) and [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
 
-1. **The 4-Pillars Mindset Framework**: Highlights the unique fusion of Legal-Grade Critical Logic (Cairo University Law School), Forensic Business Analytics (ERP Technical Support + Microsoft PL-300 certified), Vibe Coding & Rapid AI Prototyping (Streamlit, PyTorch, TrOCR), and Outcome-Driven Problem Solving (n8n & Groq autonomous pipelines).
-2. **Interactive Video Walkthrough Player**: Built-in cinema modal allowing recruiters to watch full screen project walkthroughs (Hotel Booking Diagnostics & Global Survey Analytics) without leaving the site.
-3. **STAR Methodology Case Studies**: Deep-dive modals presenting the **Business Problem $\to$ Strategy $\to$ Measurable Outcome $\to$ Live Artifacts** for each project.
-4. **Instant WhatsApp & Hiring Actions**: Direct 1-click WhatsApp chat pre-formatted for hiring managers, verified email, and updated ATS-compliant Resume PDF download.
-5. **Zero Build Hurdles**: Pure HTML5, modern CSS with Glassmorphism, and vanilla JavaScript loading in <100ms with zero npm or runtime dependencies.
+## Two-Tier Project Showcase (10 Projects)
 
----
+### Tier 1 — Core AI Engineering & Agentic Systems (7)
+1. **[FoodWise AI](https://foodwise.mostafa-eltaweel000.workers.dev)** *(Flagship)* — LangGraph, `pgvector` Hybrid RAG, FastAPI, Supabase `50/50` RLS (`315` passed tests, `10/10` evals, `Recall@5 = 1.0000`, `0` violations).
+2. **[Job Fair AI Recruiter Copilot](https://2baea7d7.job-fair-portfolio.pages.dev/)** — Cloudflare Edge Worker LLM proxy + Gemini API + Streamlit companion + deterministic fallback.
+3. **[Autonomous AI Lead Qualification Agent](https://github.com/mostafaeltaweel/ai-lead-qualification-agent)** — 4-pipeline n8n + Groq Llama 3 70B (`<30s` response latency).
+4. **RxHand-AI** — Open-vocabulary TrOCR + CLAHE + SQLite HITL (`8.4%` CER, `72.9%` zero-shot OOV accuracy).
+5. **[Hotel Booking Diagnostics & LangChain Agent](https://github.com/mostafaeltaweel/hotel-booking-analytics)** — `119,390` records, SQL CTEs, Power BI DAX, LangChain/Gemini agent.
+6. **[Electricity Theft Detection](https://theft-electric-detection-c.streamlit.app/)** — Dual-branch `2D-CNN + LSTM` on Streamlit Cloud.
+7. **[EmoLens](https://facial-emotion-recognition-m.streamlit.app/)** — Real-time `EfficientNet-B3 + CBAM` (`<45ms`) on Streamlit Cloud.
 
-## 📂 Project Directory Structure
+### Tier 2 — Enterprise SaaS, Product Engineering & BI (3)
+8. **HMS Multi-Tenant Hospitality SaaS (iTechPro · Group D Pricing Engine)** — `.NET 10` Clean Architecture, `Next.js 15`, `62` tables, `TenantId` isolation, price-freeze snapshots & immutable invoicing.
+9. **CardStudio 90×50** — Zero-build ES6, 300 DPI Canvas (`1063×591px`), offline Reed-Solomon QR engine, `jsPDF` 2-page print export, AR/EN RTL.
+10. **Financial Fraud Analytics at Scale (PL-300)** — Power BI DAX model auditing `1.049M` synthetic transactions (`1,142` fraud-labeled cases).
 
-```text
-portfolio-v2/
-├── index.html                     # Main interactive single-page portfolio
-├── style.css                      # Ultra-modern dark theme, glassmorphism & responsive CSS
-├── script.js                      # Modal management, category filtering, and interactive logic
-├── assets/
-│   ├── images/                    # Project thumbnails, portrait, and diagrams
-│   ├── videos/                    # Hotel Booking demo & Power BI Survey demo
-│   ├── certificates/              # Microsoft PL-300 & Google Data Analytics credentials
-│   └── downloads/
-│       ├── Mostafa-Eltaweel-Resume.pdf      # Updated ATS-compliant CV
-│       ├── Booking Analysis.pbix             # Hotel Booking Power BI project
-│       ├── Synthetic_Financial_datasets.pbix # Financial Fraud Power BI model
-│       └── ai-lead-automation-workflows.zip  # Complete 4-pipeline n8n package
-└── README.md
-```
-
----
-
-## 🚀 How to Run & Preview Locally
-
-Since this version uses pure web standards without external build dependencies, you can preview it immediately with Python:
+## Build & Verify
 
 ```bash
-# In the portfolio-v2 folder:
-py -m http.server 8000
+npm run build   # Validates src/data/*.json and compiles index.html + clean _site/
+npm test        # Verifies schema, counts, case-sensitive paths, AI KB & zero legacy clutter
 ```
-
-Then open `http://localhost:8000` in your web browser.
-
----
-
-## 🌐 Deploying to GitHub Pages
-
-1. Create or select a repository on GitHub (e.g. `mostafaeltaweel-portfolio`).
-2. Push the contents of `portfolio-v2/` to the `main` branch.
-3. In GitHub Repository **Settings $\to$ Pages**, set the source branch to **`main` / (root)**.
-4. Your portfolio will be live worldwide in seconds!
-
-© 2026 Mostafa Eltaweel.

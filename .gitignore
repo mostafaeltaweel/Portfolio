@@ -1,13 +1,7 @@
-# Reference and downloaded scraper files
-Lina Haddad — Digital Product Builder_files/
-*_files/
-
-# Operating System Files
+﻿# Operating System Files
 .DS_Store
 .DS_Store?
 ._*
-.Spotlight-V100
-.Trashes
 ehthumbs.db
 Thumbs.db
 [Dd]esktop.ini
@@ -19,31 +13,35 @@ Thumbs.db
 *.swo
 *~
 
-# Environment & Credentials
+# Environment & Secrets
 .env
 .env.*
 !.env.example
+*.pem
+*.key
+*.cert
 
-# Node.js & Dependencies
+# Private Local Consolidated Workspace (NEVER push to GitHub)
+_local/
+
+# Dependencies & Build Output
 node_modules/
-
-# Python & Virtual Environments
-__pycache__/
-*.py[cod]
-*$py.class
-env/
-venv/
-ENV/
-
-# Build & Temporary Files
+_site/
+.vercel/
+artifacts/
+output/
 tmp/
 temp/
-output/
-artifacts/
 .cache/
+.playwright-mcp/
+config.json
+supabase/
 
-# Local Logs & Backup Files
+# Logs, Backups & Local Docs
 *.log
 *.bak
 *.tmp
 *.orig
+*.docx
+__pycache__/
+*.py[cod]
