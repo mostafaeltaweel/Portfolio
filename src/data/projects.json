@@ -573,26 +573,27 @@
     }
   },
   {
-    "id": "financial-fraud",
+    "id": "powerbi-survey",
     "visible": true,
     "tier": "enterprise",
     "featured": false,
-    "eyebrow": "Executive BI · PL-300",
-    "impactBadge": "1.05M Records Audited",
-    "title": "Financial Fraud Analytics at Scale",
-    "summary": "Interactive Power BI dashboard scanning 1.049M synthetic transactions to pinpoint the exact payment channels carrying 100% of labeled fraud.",
-    "image": "assets/images/projects/financial-fraud.png",
-    "imageAlt": "Financial Fraud Analytics Power BI Dashboard",
+    "eyebrow": "Executive BI · Video Demo",
+    "impactBadge": "630+ Survey Responses",
+    "title": "Data Professional Global Survey Analytics",
+    "summary": "Interactive Power BI dashboard turning 630+ global practitioner responses into clear salary benchmarks, tool adoption trends, and role satisfaction drivers.",
+    "image": "assets/images/projects/powerbi-survey.jpg",
+    "imageAlt": "Data Professional Global Survey Analytics Power BI Dashboard",
+    "video": "assets/videos/powerbi-survey-demo.mp4",
     "tech": [
       "Power BI PL-300",
       "DAX",
-      "Risk Analytics"
+      "Salary Benchmarking"
     ],
     "actions": [
       {
-        "label": "Download .pbix",
-        "url": "assets/downloads/Synthetic_Financial_datasets.pbix",
-        "download": true,
+        "label": "Watch Video",
+        "action": "video",
+        "videoSrc": "assets/videos/powerbi-survey-demo.mp4",
         "primary": true
       },
       {
@@ -601,44 +602,39 @@
       }
     ],
     "caseStudy": {
-      "category": "Analytics & Risk BI (Supporting · PL-300)",
-      "problem": "Across ~1.049 million synthetic financial transactions, only 1,142 cases (0.11%) are labeled fraudulent, making unguided manual auditing slow and noisy.",
-      "approach": "Built an enterprise Power BI report with tiered DAX measures tracking transaction counts, amounts, fraud counts, fraud rates, and transaction-type slices with interactive filters.",
-      "outcome": "Snapshot confirms all 1,142 visible fraud-labeled cases occur in CASH_OUT (578) and TRANSFER (564), demonstrating focused rule-based monitoring. Scope note: synthetic dataset snapshot for portfolio analysis—fraud-labeled amount does not represent recovered or prevented funds.",
+      "category": "Business Intelligence & Market Insights (PL-300)",
+      "problem": "Understanding global salary distributions, tool adoption (Power BI vs Tableau vs Python), and career satisfaction across 630+ data professionals requires clean multidimensional filtering instead of raw spreadsheets.",
+      "approach": "Designed an interactive Power BI dashboard with normalized dimensions, dynamic DAX compensation measures, geographic satisfaction slices, and drill-through views packaged with a recorded video walkthrough.",
+      "outcome": "Surfaces regional salary patterns, preferred learning paths, and satisfaction drivers for analysts transitioning into senior roles. Scope note: public global practitioner benchmark survey (630+ responses); insights are directional market benchmarks rather than formal compensation audits.",
       "links": [
         {
-          "label": "Download Power BI (.pbix)",
-          "url": "assets/downloads/Synthetic_Financial_datasets.pbix",
-          "download": true,
+          "label": "Watch Video Walkthrough",
+          "action": "video",
+          "videoSrc": "assets/videos/powerbi-survey-demo.mp4",
           "primary": true
-        },
-        {
-          "label": "View Dashboard Snapshot",
-          "url": "assets/images/projects/financial-fraud.png",
-          "external": true
         }
       ],
       "pitch": {
-        "hook": "Finding 0.11% fraud across 1.05 million transactions manually is a losing battle.",
-        "problem": "Compliance and finance teams burn hours chasing false alarms when monitoring rules spread effort evenly across every transaction channel.",
-        "solution": "An executive Power BI (PL-300) risk dashboard auditing ~1.049M transactions with tiered DAX measures isolating exact fraud concentration by payment type.",
-        "value": "Shows that 100% of labeled fraud sits inside just two channels (CASH_OUT and TRANSFER) — letting monitoring teams focus spend where real loss risk lives and cut noisy manual review.",
-        "cta": "Download the .pbix report to explore the DAX model, or message me to build executive risk dashboards for your finance team."
+        "hook": "Hiring or retaining data talent without real salary and tool benchmarks leads to wasted budget and avoidable churn.",
+        "problem": "HR teams and hiring managers staring at raw survey spreadsheets miss which tools, regions, and role levels actually drive compensation and career satisfaction.",
+        "solution": "An interactive Power BI (PL-300) executive dashboard with dynamic DAX measures that slices 630+ global practitioner responses by role, country, tool stack, and satisfaction in seconds.",
+        "value": "Gives leadership faster compensation benchmarking, clearer upskilling priorities (Power BI vs Python vs SQL), and reusable BI storytelling templates that save hours of manual reporting every quarter.",
+        "cta": "Watch the full video walkthrough above, or message me on WhatsApp to build custom executive Power BI dashboards on top of your HR, sales, or operations data."
       }
     },
     "ar": {
-      "eyebrow": "ذكاء أعمال تنفيذي · PL-300",
-      "impactBadge": "فحص 1.05 مليون معاملة",
-      "title": "تحليلات الاحتيال المالي على نطاق واسع",
-      "summary": "لوحة Power BI تفاعلية تفحص 1.049 مليون معاملة محاكاة لتحديد القناتين اللتين تتركّز فيهما 100% من حالات الاحتيال المسجّلة.",
-      "category": "تحليلات المخاطر وBI (PL-300)",
-      "outcome": "يؤكد التقرير أن كل حالات الاحتيال المرصودة (1,142 حالة) تتركّز في CASH_OUT (578) وTRANSFER (564)، مما يثبت جدوى الرقابة المركّزة. حدود النطاق: لقطة بيانات محاكاة لأغراض العرض التحليلي؛ المبالغ لا تمثّل أموالاً مستردة فعلياً.",
+      "eyebrow": "ذكاء أعمال تنفيذي · عرض فيديو",
+      "impactBadge": "تحليل 630+ استجابة عالمية",
+      "title": "تحليل استبيان محترفي البيانات العالمي",
+      "summary": "لوحة Power BI تفاعلية تحوّل أكثر من 630 استجابة لمحترفي البيانات حول العالم إلى مقارنات رواتب واضحة، اتجاهات أدوات، ومؤشرات رضا وظيفي.",
+      "category": "ذكاء الأعمال ورؤى السوق (PL-300)",
+      "outcome": "يُبرز أنماط الرواتب الإقليمية ومسارات الأدوات المفضلة ومحركات الرضا الوظيفي لمحللي البيانات عند الترقّي لمناصب أقدم. حدود النطاق: استبيان معياري عام (630+ مشارك)؛ النتائج مؤشرات سوقية إرشادية وليست تدقيق أجور رسمياً.",
       "pitch": {
-        "hook": "اكتشاف 0.11% احتيال وسط 1.05 مليون معاملة يدوياً معركة خاسرة.",
-        "problem": "تستنزف فرق الامتثال والمالية ساعات في الإنذارات الكاذبة عندما تتوزع قواعد المراقبة بالتساوي على كل قنوات الدفع.",
-        "solution": "لوحة مخاطر Power BI (PL-300) تحلل ~1.049 مليون معاملة بمقاييس DAX متدرجة تعزل تركز الاحتيال الدقيق حسب نوع العملية.",
-        "value": "تكشف أن 100% من الاحتيال المسجّل يتركّز في قناتين فقط (CASH_OUT وTRANSFER) — مما يمكّن فرق الرقابة من توجيه الجهد والميزانية لموضع الخطر الحقيقي وتقليل المراجعة اليدوية.",
-        "cta": "حمّل ملف .pbix لاستكشاف نموذج DAX، أو راسلني لبناء لوحات مخاطر تنفيذية لفريقك المالي."
+        "hook": "توظيف أو استبقاء كفاءات البيانات بدون مقارنات رواتب وأدوات واضحة يؤدي إلى هدر الميزانية وزيادة دوران الموظفين.",
+        "problem": "فرق الموارد البشرية والمديرون يضيعون وقتاً طويلاً في ملفات Excel خام دون رؤية دقيقة حول الأدوات والمناطق والخبرات التي تقود الأجور والرضا الوظيفي.",
+        "solution": "لوحة Power BI تنفيذية (PL-300) بمقاييس DAX ديناميكية تحلل أكثر من 630 استجابة عالمية حسب المسمى الوظيفي والبلد والأدوات ومستوى الرضا خلال ثوانٍ.",
+        "value": "تمنح الإدارة قرارات أسرع في تسعير الرواتب، أولويات تدريب أوضح (Power BI مقابل Python وSQL)، وقالب تقارير تنفيذية يوفر ساعات من التحضير اليدوي كل ربع سنة.",
+        "cta": "شاهد الشرح بالفيديو أعلى الكارت، أو راسلني على واتساب لبناء لوحات Power BI تنفيذية مخصصة لبيانات الموارد البشرية أو المبيعات أو التشغيل."
       }
     }
   },

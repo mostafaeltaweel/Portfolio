@@ -17,7 +17,7 @@ flowchart TD
 ```
 
 - **Tier 1 (`#projects`)** keeps AI recruiters focused strictly on **Agentic AI, RAG, LLM Automation, and Deep Learning/CV**.
-- **Tier 2 (`#enterprise-builds`)** showcases **HMS (.NET 10 Multi-Tenant SaaS Pricing Engine)**, **Hotel Diagnostics & LangChain AI Agent**, **CardStudio 90×50 (300 DPI Canvas + Offline QR Engine)**, and **Financial Fraud Analytics (PL-300)** as differentiating production engineering depth without diluting the headline.
+- **Tier 2 (`#enterprise-builds`)** showcases **HMS (.NET 10 Multi-Tenant SaaS Pricing Engine)**, **Hotel Diagnostics & LangChain AI Agent**, **CardStudio 90×50 (300 DPI Canvas + Offline QR Engine)**, and **Data Professional Global Survey Analytics (PL-300)** as differentiating production engineering depth without diluting the headline.
 
 ## 3. CI/CD Pipeline (`.github/workflows/pages.yml`)
 On every push to `main`:

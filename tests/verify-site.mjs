@@ -43,6 +43,10 @@ assert.ok(dataMatch, 'Missing #portfolio-data payload');
 const embedded = JSON.parse(dataMatch[1]);
 assert.equal(embedded.projects.length, 9, 'Portfolio data must hold exactly the 9 visible production projects');
 assert.ok(!embedded.projects.some(p => p.id === 'rxhand-ai'), 'Hidden project leaked into portfolio data');
+assert.ok(embedded.projects.some(p => p.id === 'powerbi-survey'), 'powerbi-survey missing from portfolio data');
+assert.ok(!embedded.projects.some(p => p.id === 'financial-fraud'), 'Removed financial-fraud still present in portfolio data');
+assert.ok(html.includes('id="project-powerbi-survey"'), 'powerbi-survey card missing from HTML');
+assert.ok(!html.includes('id="project-financial-fraud"'), 'Removed financial-fraud card still present in HTML');
 for (const p of embedded.projects) {
   for (const k of ['hook', 'problem', 'solution', 'value', 'cta']) {
     assert.ok(p.caseStudy?.pitch?.[k]?.trim(), `Missing pitch.${k} on ${p.id}`);
